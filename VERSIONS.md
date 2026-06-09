@@ -97,5 +97,5 @@ Chronological log of every extracted build (live + PTR), oldest first.
 * `2.55.16.96846` — Live — `e585ec63113f` — history
 * `2.55.16.96870` — Live — `e0faff7e4148` — history
 * `2.55.16.96881` — Live — `92b3c62db093` — history
-* `2.55.16.96790` — PTR — 2026-06-07
 * `2.55.16.97039` — Live — 2026-06-09
+* `2.55.16.96790` — PTR — 2026-06-09
