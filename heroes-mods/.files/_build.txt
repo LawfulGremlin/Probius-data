@@ -1,4 +1,0 @@
-version 2.55.17.97771
-build-config 8c9b7d1cb91b046aa4efb91db5364710
-cdn-config 649138484b857978ae5c73772091d880
-cdn-path tpr/Hero-Live-a
