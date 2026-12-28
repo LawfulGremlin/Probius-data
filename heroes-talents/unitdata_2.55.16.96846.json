@@ -2274,7 +2274,7 @@
           "icon": "storm_ui_icon_deathwing_onslaught.png",
           "name": "Onslaught",
           "fullText": "After <c val=\"bfd4fd\">0.5</c> seconds, Deathwing lunges in a direction dealing <c val=\"bfd4fd\">60</c><c val=\"a7a7a7\">~~0.04~~</c> damage to enemies and Slowing them by <c val=\"bfd4fd\">35%</c> for <c val=\"bfd4fd\">2</c> seconds. Deathwing bites enemies at the end of the lunge, dealing an additional <c val=\"bfd4fd\">120</c><c val=\"a7a7a7\">~~0.04~~</c> damage.<n/><n/><c val=\"d8ab80-87564b\">World Breaker: Earth Shatter</c><n/>Damage and Stun enemies in two lines",
-          "cooldownText": "Cooldown: 5 seconds"
+          "cooldownText": "Cooldown: 6 seconds"
         },
         {
           "nameId": "DeathwingEarthShatter",
@@ -2346,7 +2346,7 @@
           "icon": "storm_ui_icon_deathwing_mount.png",
           "name": "Dragonflight",
           "fullText": "After <c val=\"bfd4fd\">3</c> seconds, fly into the sky, becoming Immune to all effects and gaining <c val=\"bfd4fd\">2.5%</c> Health per second. Once cast, this ability cannot be interrupted. Cannot be cast for <c val=\"bfd4fd\">6</c> seconds after taking damage, Basic Attacking or casting an Ability.",
-          "cooldownText": "Cooldown: 15 seconds"
+          "cooldownText": "Cooldown: 20 seconds"
         }
       ],
       "spray": [
@@ -3988,7 +3988,7 @@
     "unitId": "GazloweXplodiumChargeArkReaktorRockItTurret",
     "portraits": {},
     "life": {
-      "amount": 510,
+      "amount": 600,
       "scale": 0,
       "regenRate": -30,
       "regenScale": 0
@@ -11826,7 +11826,7 @@
           "_hdp5LinkId": "MuradinStormBolt|MuradinStormbolt|Q",
           "icon": "storm_ui_icon_muradin_stormbolt.png",
           "name": "Storm Bolt",
-          "fullText": "Throw a hammer, dealing <c val=\"bfd4fd\">110</c><c val=\"a7a7a7\">~~0.04~~</c> damage to the first enemy hit and Stunning them for <c val=\"bfd4fd\">1.25</c> seconds<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Quest:</c> Basic Attack enemies affected by Stuns, Slows, or Roots. Slowed or Rooted enemies grant <c val=\"bfd4fd\">1</c> stack. Stunned enemies provide <c val=\"bfd4fd\">2</c> stacks.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Reward:</c> Upon hitting <c val=\"bfd4fd\">40</c> targets, Storm Bolt pierces to hit an additional target, and Muradin's Basic Attacks reduce the cooldown of Storm Bolt by <c val=\"bfd4fd\">0.5</c> seconds.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Mythic Reward:</c> Upon hitting <c val=\"bfd4fd\">160</c> targets, Storm Bolt's range is increased by <c val=\"bfd4fd\">50%</c>, width increased by <c val=\"bfd4fd\">100%</c>, and now pierces all targets.",
+          "fullText": "Throw a hammer, dealing <c val=\"bfd4fd\">110</c><c val=\"a7a7a7\">~~0.04~~</c> damage to the first enemy hit and Stunning them for <c val=\"bfd4fd\">1.25</c> seconds<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Quest:</c> Basic Attack Heroes affected by Stuns, Slows, or Roots. Slowed or Rooted enemies grant <c val=\"bfd4fd\">1</c> stack. Stunned enemies provide <c val=\"bfd4fd\">2</c> stacks.  If the Hero dies within <c val=\"bfd4fd\">3</c> seconds, gain <c val=\"bfd4fd\">5</c> stacks.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Reward:</c> Upon hitting <c val=\"bfd4fd\">45</c> targets, Storm Bolt pierces to hit an additional target, and Muradin's Basic Attacks reduce the cooldown of Storm Bolt by <c val=\"bfd4fd\">0.5</c> seconds.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Mythic Reward:</c> Upon hitting <c val=\"bfd4fd\">160</c> targets, Storm Bolt's range is increased by <c val=\"bfd4fd\">50%</c>, width increased by <c val=\"bfd4fd\">100%</c>, and now pierces all targets.",
           "cooldownText": "Cooldown: 10 seconds"
         },
         {
@@ -12316,7 +12316,7 @@
         "isDisabled": false,
         "range": 2,
         "minimumRange": 0,
-        "period": 1,
+        "period": 1.1,
         "damage": 95,
         "damageScale": 0.04
       }
@@ -12421,7 +12421,7 @@
         "isDisabled": false,
         "range": 2,
         "minimumRange": 0,
-        "period": 1,
+        "period": 1.1,
         "damage": 95,
         "damageScale": 0.04
       }
@@ -12859,7 +12859,7 @@
     "unitId": "TinkerRockItTurret",
     "portraits": {},
     "life": {
-      "amount": 510,
+      "amount": 600,
       "scale": 0.05,
       "regenRate": -30,
       "regenScale": 0.05
@@ -12885,7 +12885,7 @@
     "unitId": "TinkerRockItTurretPlaceholderDummy",
     "portraits": {},
     "life": {
-      "amount": 510,
+      "amount": 600,
       "scale": 0,
       "regenRate": -30,
       "regenScale": 0
@@ -16395,7 +16395,7 @@
           "_hdp5LinkId": "PlantHorrorOvergrowthPlant|PlantHorrorOvergrowth|W",
           "icon": "storm_ui_icon_gardenterror_overgrowth.png",
           "name": "Overgrowth",
-          "fullText": "Spawn an Overgrowth that disables nearby Structures. You deal <c val=\"bfd4fd\">100%</c> bonus damage to Structures affected by Overgrowth. Slowly loses Health over <c val=\"bfd4fd\">25</c> seconds.",
+          "fullText": "Spawn an Overgrowth that disables nearby Structures.  You deal <c val=\"bfd4fd\">100%</c> bonus damage to Structures affected by Overgrowth.  Slowly loses Health over <c val=\"bfd4fd\">25</c> seconds.",
           "cooldownText": "Cooldown: 25 seconds"
         },
         {
@@ -18536,7 +18536,7 @@
           "_hdp5LinkId": "LostVikingsSpinToWin|LostVikingsSpinToWin|Q",
           "icon": "storm_ui_icon_lostvikings_spintowin.png",
           "name": "Spin To Win!",
-          "fullText": "Activate to have each Viking deal <c val=\"bfd4fd\">85</c><c val=\"a7a7a7\">~~0.04~~</c> damage to nearby enemies. Deals <c val=\"bfd4fd\">100%</c> bonus damage to enemy Heroes.",
+          "fullText": "Activate to have each Viking deal <c val=\"bfd4fd\">85</c><c val=\"a7a7a7\">~~0.04~~</c> damage to nearby enemies.  Deals <c val=\"bfd4fd\">100%</c> bonus damage to enemy Heroes.",
           "cooldownText": "Cooldown: 10 seconds"
         },
         {
@@ -18608,7 +18608,7 @@
           "_hdp5LinkId": "LostVikingsLongboatRaidNewer|LostVikingsLongboatRaid|Heroic",
           "icon": "storm_ui_icon_lostvikings_longboatraid.png",
           "name": "Longboat Raid!",
-          "fullText": "Hop into an Unstoppable Longboat that fires at nearby enemies for <c val=\"bfd4fd\">128</c><c val=\"a7a7a7\">~~0.04~~</c> damage per second and can fire a mortar that deals <c val=\"bfd4fd\">228</c><c val=\"a7a7a7\">~~0.04~~</c> damage in an area. The boat has increased Health for each Viking inside. If the boat is destroyed by enemies, all Vikings are Stunned for <c val=\"bfd4fd\">1</c> second. Lasts <c val=\"bfd4fd\">15</c> seconds.<n/><n/><c val=\"ffff8a\">Requires all surviving Vikings to be nearby.</c>",
+          "fullText": "Hop into an Unstoppable Longboat that fires at nearby enemies for <c val=\"bfd4fd\">128</c><c val=\"a7a7a7\">~~0.04~~</c> damage per second and can fire a mortar that deals <c val=\"bfd4fd\">228</c><c val=\"a7a7a7\">~~0.04~~</c> damage in an area.  The boat has increased Health for each Viking inside. If the boat is destroyed by enemies, all Vikings are Stunned for <c val=\"bfd4fd\">1</c> second. Lasts <c val=\"bfd4fd\">15</c> seconds.<n/><n/><c val=\"ffff8a\">Requires all surviving Vikings to be nearby.</c>",
           "cooldownText": "Cooldown: 90 seconds"
         }
       ],
@@ -18727,7 +18727,7 @@
           "_hdp5LinkId": "LostVikingsSpinToWin|LostVikingsSpinToWin|Q",
           "icon": "storm_ui_icon_lostvikings_spintowin.png",
           "name": "Spin To Win!",
-          "fullText": "Activate to have each Viking deal <c val=\"bfd4fd\">85</c><c val=\"a7a7a7\">~~0.04~~</c> damage to nearby enemies. Deals <c val=\"bfd4fd\">100%</c> bonus damage to enemy Heroes.",
+          "fullText": "Activate to have each Viking deal <c val=\"bfd4fd\">85</c><c val=\"a7a7a7\">~~0.04~~</c> damage to nearby enemies.  Deals <c val=\"bfd4fd\">100%</c> bonus damage to enemy Heroes.",
           "cooldownText": "Cooldown: 10 seconds"
         },
         {
@@ -18799,7 +18799,7 @@
           "_hdp5LinkId": "LostVikingsLongboatRaidNewer|LostVikingsLongboatRaid|Heroic",
           "icon": "storm_ui_icon_lostvikings_longboatraid.png",
           "name": "Longboat Raid!",
-          "fullText": "Hop into an Unstoppable Longboat that fires at nearby enemies for <c val=\"bfd4fd\">128</c><c val=\"a7a7a7\">~~0.04~~</c> damage per second and can fire a mortar that deals <c val=\"bfd4fd\">228</c><c val=\"a7a7a7\">~~0.04~~</c> damage in an area. The boat has increased Health for each Viking inside. If the boat is destroyed by enemies, all Vikings are Stunned for <c val=\"bfd4fd\">1</c> second. Lasts <c val=\"bfd4fd\">15</c> seconds.<n/><n/><c val=\"ffff8a\">Requires all surviving Vikings to be nearby.</c>",
+          "fullText": "Hop into an Unstoppable Longboat that fires at nearby enemies for <c val=\"bfd4fd\">128</c><c val=\"a7a7a7\">~~0.04~~</c> damage per second and can fire a mortar that deals <c val=\"bfd4fd\">228</c><c val=\"a7a7a7\">~~0.04~~</c> damage in an area.  The boat has increased Health for each Viking inside. If the boat is destroyed by enemies, all Vikings are Stunned for <c val=\"bfd4fd\">1</c> second. Lasts <c val=\"bfd4fd\">15</c> seconds.<n/><n/><c val=\"ffff8a\">Requires all surviving Vikings to be nearby.</c>",
           "cooldownText": "Cooldown: 90 seconds"
         }
       ],
@@ -18918,7 +18918,7 @@
           "_hdp5LinkId": "LostVikingsSpinToWin|LostVikingsSpinToWin|Q",
           "icon": "storm_ui_icon_lostvikings_spintowin.png",
           "name": "Spin To Win!",
-          "fullText": "Activate to have each Viking deal <c val=\"bfd4fd\">85</c><c val=\"a7a7a7\">~~0.04~~</c> damage to nearby enemies. Deals <c val=\"bfd4fd\">100%</c> bonus damage to enemy Heroes.",
+          "fullText": "Activate to have each Viking deal <c val=\"bfd4fd\">85</c><c val=\"a7a7a7\">~~0.04~~</c> damage to nearby enemies.  Deals <c val=\"bfd4fd\">100%</c> bonus damage to enemy Heroes.",
           "cooldownText": "Cooldown: 10 seconds"
         },
         {
@@ -18990,7 +18990,7 @@
           "_hdp5LinkId": "LostVikingsLongboatRaidNewer|LostVikingsLongboatRaid|Heroic",
           "icon": "storm_ui_icon_lostvikings_longboatraid.png",
           "name": "Longboat Raid!",
-          "fullText": "Hop into an Unstoppable Longboat that fires at nearby enemies for <c val=\"bfd4fd\">128</c><c val=\"a7a7a7\">~~0.04~~</c> damage per second and can fire a mortar that deals <c val=\"bfd4fd\">228</c><c val=\"a7a7a7\">~~0.04~~</c> damage in an area. The boat has increased Health for each Viking inside. If the boat is destroyed by enemies, all Vikings are Stunned for <c val=\"bfd4fd\">1</c> second. Lasts <c val=\"bfd4fd\">15</c> seconds.<n/><n/><c val=\"ffff8a\">Requires all surviving Vikings to be nearby.</c>",
+          "fullText": "Hop into an Unstoppable Longboat that fires at nearby enemies for <c val=\"bfd4fd\">128</c><c val=\"a7a7a7\">~~0.04~~</c> damage per second and can fire a mortar that deals <c val=\"bfd4fd\">228</c><c val=\"a7a7a7\">~~0.04~~</c> damage in an area.  The boat has increased Health for each Viking inside. If the boat is destroyed by enemies, all Vikings are Stunned for <c val=\"bfd4fd\">1</c> second. Lasts <c val=\"bfd4fd\">15</c> seconds.<n/><n/><c val=\"ffff8a\">Requires all surviving Vikings to be nearby.</c>",
           "cooldownText": "Cooldown: 90 seconds"
         }
       ],
