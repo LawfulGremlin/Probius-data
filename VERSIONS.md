@@ -39,3 +39,4 @@ Chronological log of every extracted build (live + PTR), oldest first.
 * `2.51.0.80333` — Live — `f27be1d66924` — history
 * `2.51.1.80702` — Live — `05986a59f755` — history
 * `2.51.2.81376` — Live — `6c159f321cad` — history
+* `2.52.0.81700` — Live — `f8bbccf052e3` — history
